@@ -14,7 +14,7 @@ PATH -> "textures/blocks/dirt.png" This is the path option, this will render ima
 `buy-price:` Buy price per item.<br />
 `sell-price:` Sell price per item. when this option is 0.0 players wont be able to sell this item!
 
-### ITEM type example:
+### Type ITEM:
 
 ```
       bucket:
@@ -32,7 +32,7 @@ you can also enchant normal items "tools and armour" to add enchantments see; EN
 
 `item:` Is the material name, see https://www.digminecraft.com/lists/item_id_list_pc_1_9.php for a full list of item names. Be aware that item names has to be uppercase!
 
-### ENCHANTMENT type example:
+### Type ENCHANTMENT:
 
 ```
       efficiency:
@@ -51,7 +51,7 @@ you can also enchant normal items "tools and armour" to add enchantments see; EN
 
 `enchantment:` All enchantments are supported, but not all enchantments can be applied to every block/item/tool see https://minecraft.fandom.com/wiki/Enchanting for a full list of enchantments and how to apply them.
 
-### POTION type example:
+### Type POTION:
 
 ```
       speed:
@@ -78,7 +78,7 @@ you can also enchant normal items "tools and armour" to add enchantments see; EN
 
 &emsp;`upgraded:` false is the upgraded potion option, if set to true the potion will be a upgraded potion.<br />
 
-### COMMAND type example:
+### Type COMMAND:
 
 ```
       spawn:
