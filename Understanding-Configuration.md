@@ -12,7 +12,9 @@ URL -> "https://google.com/myepicimage.png" Images can be loaded from an externa
 PATH -> "textures/blocks/dirt.png" This is the path option, this will render images from the bedrock vanilla cient which are 2D <br />
 
 `buy-price:` Buy price per item.<br />
-`sell-price:` Sell price per item. when this option is 0.0 players wont be able to sell this item!
+`sell-price:` Sell price per item.<br />
+
+_**price options; if a price is set on 0 its either free or not buy-able. If you don't want to sell/buy an item you can simply remove the full line. include buy-price: - sell-price:**_
 
 ### Type ITEM
 
@@ -26,7 +28,7 @@ PATH -> "textures/blocks/dirt.png" This is the path option, this will render ima
         sell-price: 0.0
 ```
  
-`type:` ITEM, type item will treat item as an item. Type currently has 5 options; item, enchantment, command, potion and spawners.
+`type:` ITEM; type item will treat item as an item. Type currently has 5 options; item, enchantment, command, potion and spawners.
 in case you want to buy or sell a normal item the type has to be set on ITEM.
 you can also enchant normal items "tools and armour" to add enchantments see; ENCHANTMENT type example.
 
@@ -45,7 +47,7 @@ you can also enchant normal items "tools and armour" to add enchantments see; EN
         sell-price: 0.0
 ```
 
-`type:` ENCHANTMENT, type enchantment will apply an enchantment to an item or Enchanted Book.
+`type:` ENCHANTMENT; type enchantment will apply an enchantment to an item or Enchanted Book.
 
 `item:` You can add enchantments to every item that is able to set an enchantment to. Make sure that the item is in uppercase!
 
@@ -92,6 +94,26 @@ you can also enchant normal items "tools and armour" to add enchantments see; EN
 
 `label:` You can add a custom text on the form.
 
-`type:` COMMAND, type command will execute a command. Commands will be preformed as an OP'ed player and will bypass all permissions needed.
+`type:` COMMAND; type command will execute a command. Commands will be preformed as an OP'ed player and will bypass all permissions needed.
 
 `command:` The command to preform. You can use the player placeholder %playername% to set the player name in command.
+
+### Type BACK
+
+```
+      Back:
+        permission: PLAYER
+        type: BACK
+```
+
+`type:` BACK; This button Type can be added into the item list, when clicked you will get redirected to the main menu.
+
+### Type CANCEL
+
+```
+      Cancel:
+        permission: PLAYER
+        type: CANCEL
+```
+
+`type:` CANCEL; Just like the back button this is an item list button, when clicked the item list menu will close.
