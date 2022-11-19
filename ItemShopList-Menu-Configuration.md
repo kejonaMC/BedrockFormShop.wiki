@@ -18,7 +18,7 @@ _**price options; if a price is set on 0 its either free or not buy-able. If you
 
 ### Type ITEM
 
-```
+```yaml
       bucket:
         permission: PLAYER
         image: "default"
@@ -36,7 +36,7 @@ you can also enchant normal items "tools and armour" to add enchantments see; EN
 
 ### Type ENCHANTMENT
 
-```
+```yaml
       efficiency:
         permission: PLAYER
         image: "default"
@@ -55,7 +55,7 @@ you can also enchant normal items "tools and armour" to add enchantments see; EN
 
 ### Type POTION
 
-```
+```yaml
       speed:
         permission: PLAYER
         image: "default"
@@ -82,7 +82,7 @@ you can also enchant normal items "tools and armour" to add enchantments see; EN
 
 ### Type COMMAND
 
-```
+```yaml
     stick:
       title: "free sticks for everyone!"
       permission: PLAYER
@@ -103,7 +103,7 @@ you can also enchant normal items "tools and armour" to add enchantments see; EN
 
 ### Type BACK
 
-```
+```yaml
       Back:
         permission: PLAYER
         type: BACK
@@ -113,7 +113,7 @@ you can also enchant normal items "tools and armour" to add enchantments see; EN
 
 ### Type CANCEL
 
-```
+```yaml
       Cancel:
         permission: PLAYER
         type: CANCEL
