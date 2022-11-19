@@ -9,10 +9,12 @@ menu:
       permission: PLAYER
       image: "default/coal_ore"
 ```
+`image: "default/coal_ore"`<br />
+For main menu you will have to specify which item img you want to use! in this case coal_ore. this option does NOT work on item list menus!<br />
+`Ores:` <br />
+Will be the Key/Link to the ItemShopList Menu. This is case sensitive!<br />
 
-`Ores:` Will be the Key/Link to the ItemShopList Menu. This is case sensitive!<br />
-
-The example above is the default codeblock. Main menu buttons can have optionals.
+The example above is the default codeblock. Main menu buttons can have optionals. see below!
 
 ```yaml
 isExit: true
