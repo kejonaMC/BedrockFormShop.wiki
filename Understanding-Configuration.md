@@ -83,20 +83,23 @@ you can also enchant normal items "tools and armour" to add enchantments see; EN
 ### Type COMMAND
 
 ```
-      spawn:
-        permission: PLAYER
-        label: "You can buy the spawn command for $%buyprice% \nthe command will take you back to spawn"
-        image: "https://i.imgur.com/XqQZQZq.png"
-        type: COMMAND
-        command: "spawn"
-        buy-price: 0.0
+    stick:
+      title: "free sticks for everyone!"
+      permission: PLAYER
+      label: "You can buy the spawn command for %buyprice% \nthe command will take you back to spawn"
+      image: "https://www.askideas.com/wp-content/uploads/2016/11/Funny-Animal-Dog-Face-Picure.jpg"
+      type: COMMAND
+      commands:
+        - "console; give %player_name% stick 1"
+        - "console; say %player_name% bought some sticks"
+      buy-price: 0.0
 ```
 
 `label:` You can add a custom text on the form.
 
 `type:` COMMAND; type command will execute a command. Commands will be preformed as an OP'ed player and will bypass all permissions needed.
 
-`command:` The command to preform. You can use the player placeholder %playername% to set the player name in command.
+`command:` The command to preform. You can use the player placeholder %player_name% to set the player name in command.
 
 ### Type BACK
 
